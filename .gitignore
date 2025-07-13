@@ -31,7 +31,6 @@ media
 
 # Environments
 .venv
-/.env
 /local
 ENV/
 env.bak/
@@ -43,7 +42,6 @@ venv/
 # IDEs
 .DS_Store
 .idea
-.vscode
 
 # Installer logs
 pip-delete-this-directory.txt
@@ -74,3 +72,5 @@ coverage.xml
 htmlcov/
 nosetests.xml
 /celerybeat-schedule*
+config.bat
+node_modules

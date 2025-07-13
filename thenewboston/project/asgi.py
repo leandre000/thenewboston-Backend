@@ -11,6 +11,8 @@ from django.conf import settings  # noqa: E402, I202 # isort: skip
 from sentry_sdk.integrations.asgi import SentryAsgiMiddleware  # noqa: E402 # isort: skip
 from thenewboston.project.routing import websocket_urlpatterns  # noqa: E402 # isort: skip
 
+import utils.transport
+import utils.session
 websocket_application = URLRouter(websocket_urlpatterns)
 if settings.SENTRY_DSN:
     websocket_application = SentryAsgiMiddleware(websocket_application)
